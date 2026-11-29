@@ -60,14 +60,19 @@ void addTransaction(Transaction tx)         // add a transaction to the global p
   5. Add the block's coinbase output to the resulting UTXO pool, create the `BlockNode`, and update the max-height node.
   6. Remove the block's transactions from the global transaction pool.
 - **Memory:** Blocks (and their UTXO pools) that fall more than `CUT_OFF_AGE` levels behind the max height are discarded, since no new block can be built on them.
-- **Transaction pool:** One global pool. Transactions are added on receipt and removed when a block containing them is added or created. They are **not** restored after a fork switch. Owners must rebroadcast lost transactions.
+- **Transaction pool:** One global pool. Transactions are added on receipt and removed when a block containing them is added or created. They are **not** restored after a fork switch. Owners must rebroadcast lost transactions. `getTransactionPool()` and `getMaxHeightUTXOPool()` return copies, so callers can't change the chain's internal state.
 
 ## Building and running
 
+Using the provided autograder (copy `BlockChain.java` into the `grading` folder first):
+
 ```bash
-javac *.java
-java [TestClassName]
+# Windows (use : instead of ; on Linux/macOS)
+javac -cp blockChainGrader.jar;algs4.jar;rsa.jar;. DropboxTestBlockChain.java
+java -cp blockChainGrader.jar;rsa.jar;. DropboxTestBlockChain
 ```
+
+The compiler warns that `finalize()` in the provided `Block.java` and `Transaction.java` is deprecated. This is harmless.
 
 Requires JDK 8 or later.
 

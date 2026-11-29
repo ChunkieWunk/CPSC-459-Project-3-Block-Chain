@@ -5,10 +5,12 @@
 **Team:**
 | Name | Email |
 |------|-------|
-| [Ngoc Le] | Ngocle23@csu.fullerton.edu |
+| Ngoc Le | Ngocle23@csu.fullerton.edu |
+| Calista Ruiz | calistaruiz@csu.fullerton.edu |
+| [Name] | [email]@csu.fullerton.edu |
 | [Name] | [email]@csu.fullerton.edu |
 
-**Extra credit:** [Yes]
+**Extra credit:** [No]
 
 ## Anything special about our submission
 

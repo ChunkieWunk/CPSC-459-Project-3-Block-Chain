@@ -8,7 +8,7 @@
 | Ngoc Le | Ngocle23@csu.fullerton.edu |
 | Calista Ruiz | calistaruiz@csu.fullerton.edu |
 | Mohammad Chaudhry | mchaudhry@csu.fullerton.edu |
-| [Name] | [email]@csu.fullerton.edu |
+| Madhavan Iyer | [ madhavani@csu.fullerton.edu |
 
 **Extra credit:** [No]
 
